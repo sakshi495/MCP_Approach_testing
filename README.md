@@ -120,3 +120,4 @@ The integration of AI in testing changes the role of QA automation engineers:
 - Automated email notifications for test results
 "# MCP_Approach_testing" 
 "# MCP_Approach_testing" 
+"# MCP_Approach_testing" 
