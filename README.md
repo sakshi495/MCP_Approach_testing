@@ -118,3 +118,4 @@ The integration of AI in testing changes the role of QA automation engineers:
 - Performance testing integration
 - Cross-browser testing coordination
 - Automated email notifications for test results
+"# MCP_Approach_testing" 
